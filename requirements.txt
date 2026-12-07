@@ -37,8 +37,8 @@ plotly==7.2.0
 # --- Config / cloud / utilities ---------------------------------------------
 python-dotenv==1.2.4
 PyYAML==6.0.4
-boto3==1.44.13               # S3-compatible client for Cloudflare R2
-botocore==1.44.13
+boto3==1.44.19               # S3-compatible client for Cloudflare R2
+botocore==1.44.19
 requests==2.34.2             # required by streamlit (plotly and pytest list it only under extras)
 
 # --- Test & lint (installed in CI and locally) -------------------------------
