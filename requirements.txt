@@ -31,8 +31,8 @@ pyarrow==17.0.0              # Parquet engine (zstd + predicate pushdown)
 # `import httpx` anywhere.
 
 # --- Dashboard ---------------------------------------------------------------
-streamlit==1.68.0
-plotly==7.2.0
+streamlit==1.69.0
+plotly==7.3.0
 
 # --- Config / cloud / utilities ---------------------------------------------
 python-dotenv==1.2.4
